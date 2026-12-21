@@ -6,7 +6,7 @@ targets:
     type: application
     platform: iOS
     deploymentTarget: "16.0"
-    sources: [Sources]
+    sources: [DylixApp.swift, Views.swift]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.dylix.app
